@@ -2,7 +2,7 @@
   "core": {
     "name": "SDCodex Core",
     "uri": "https://github.com/LainStable/SDCodex",
-    "version": "2.9.0",
+    "version": "2.9.1",
     "mcp": false,
     "mcp_enabled": false,
     "mcp_token": ""
@@ -11,21 +11,21 @@
     {
       "id": "gallery",
       "name": "Gallery",
-      "version": "2.3.2",
+      "version": "2.3.3",
       "description": "Disk-backed media gallery and workflow inspector. Scans folders directly, reads captions/.txt sidecars, SD prompts, and ComfyUI workflows from image metadata.",
       "repository": "https://github.com/LainStable/SDCodex-Gallery"
     },
     {
       "id": "gallery-dl",
       "name": "GalleryDL",
-      "version": "1.6.1",
+      "version": "1.6.2",
       "description": "Background gallery-dl and yt-dlp task management, quick downloads, kiosks, OAuth configuration, and a persistent activity log.",
       "repository": "https://github.com/LainStable/SDCodex-GalleryDL"
     },
     {
       "id": "rembg",
       "name": "RemBG",
-      "version": "1.19.0",
+      "version": "1.19.1",
       "description": "High-precision neural background removal, alpha matting, and batch processing powered by BiRefNet & RemBG.",
       "repository": "https://github.com/LainStable/SDCodex-RemBG"
     },

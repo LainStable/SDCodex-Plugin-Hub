@@ -2,7 +2,7 @@
   "core": {
     "name": "SDCodex Core",
     "uri": "https://github.com/LainStable/SDCodex",
-    "version": "2.9.5",
+    "version": "2.9.6",
     "mcp": false,
     "mcp_enabled": false,
     "mcp_token": ""
@@ -32,7 +32,7 @@
     {
       "id": "comfy-caption",
       "name": "ComfyCaption",
-      "version": "2.10.0",
+      "version": "2.10.1",
       "description": "Auto-captioning with LLMs/JoyCaption and ComfyUI custom workflow nodes, with the Gallery browser built in.",
       "repository": "https://github.com/LainStable/SDCodex-ComfyCaption"
     },

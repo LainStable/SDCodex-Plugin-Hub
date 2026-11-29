@@ -2,7 +2,7 @@
   "core": {
     "name": "SDCodex Core",
     "uri": "https://github.com/LainStable/SDCodex",
-    "version": "2.9.4",
+    "version": "2.9.5",
     "mcp": false,
     "mcp_enabled": false,
     "mcp_token": ""
@@ -11,51 +11,37 @@
     {
       "id": "gallery",
       "name": "Gallery",
-      "version": "2.3.3",
+      "version": "2.4.0",
       "description": "Disk-backed media gallery and workflow inspector. Scans folders directly, reads captions/.txt sidecars, SD prompts, and ComfyUI workflows from image metadata.",
       "repository": "https://github.com/LainStable/SDCodex-Gallery"
     },
     {
       "id": "gallery-dl",
       "name": "GalleryDL",
-      "version": "1.6.2",
+      "version": "1.7.0",
       "description": "Background gallery-dl and yt-dlp task management, quick downloads, kiosks, OAuth configuration, and a persistent activity log.",
       "repository": "https://github.com/LainStable/SDCodex-GalleryDL"
     },
     {
       "id": "rembg",
       "name": "RemBG",
-      "version": "1.19.1",
+      "version": "1.20.0",
       "description": "High-precision neural background removal, alpha matting, and batch processing powered by BiRefNet & RemBG.",
       "repository": "https://github.com/LainStable/SDCodex-RemBG"
     },
     {
       "id": "comfy-caption",
       "name": "ComfyCaption",
-      "version": "2.9.0",
+      "version": "2.10.0",
       "description": "Auto-captioning with LLMs/JoyCaption and ComfyUI custom workflow nodes, with the Gallery browser built in.",
       "repository": "https://github.com/LainStable/SDCodex-ComfyCaption"
     },
     {
       "id": "ai-renamer",
       "name": "AI Renamer",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "description": "Stage image and video files in a built-in Gallery browser, preview AI-generated names, then safely apply or undo batch renames.",
       "repository": "https://github.com/LainStable/SDCodex-AiRenamer"
-    },
-    {
-      "id": "betacaption",
-      "name": "Beta Caption",
-      "version": "0.5.0",
-      "description": "ComfyCaption beta channel: the boilerplate browser across two thirds, a permanent image panel (picture, details, caption editor) in the last third, and the media root from the environment.",
-      "repository": "https://github.com/LainStable/SDCodex-beta#caption"
-    },
-    {
-      "id": "betarenamer",
-      "name": "Beta Renamer",
-      "version": "0.4.0",
-      "description": "AI Renamer beta channel: the boilerplate browser across two thirds, the rename options, batch actions and staged files in the last third.",
-      "repository": "https://github.com/LainStable/SDCodex-beta#renamer"
     }
   ]
 }

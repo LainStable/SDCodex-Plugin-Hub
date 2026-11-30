@@ -2,7 +2,7 @@
   "core": {
     "name": "SDCodex Core",
     "uri": "https://github.com/LainStable/SDCodex",
-    "version": "2.9.10",
+    "version": "2.9.11",
     "mcp": false,
     "mcp_enabled": false,
     "mcp_token": ""
@@ -25,8 +25,8 @@
     {
       "id": "rembg",
       "name": "RemBG",
-      "version": "1.20.0",
-      "description": "High-precision neural background removal, alpha matting, and batch processing powered by BiRefNet & RemBG.",
+      "version": "1.21.0",
+      "description": "GPU-accelerated neural background removal with CPU fallback, alpha matting, and batch processing powered by BiRefNet & RemBG.",
       "repository": "https://github.com/LainStable/SDCodex-RemBG"
     },
     {

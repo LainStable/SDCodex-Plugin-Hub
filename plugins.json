@@ -2,7 +2,7 @@
   "core": {
     "name": "SDCodex Core",
     "uri": "https://github.com/LainStable/SDCodex",
-    "version": "2.9.17",
+    "version": "2.9.18",
     "mcp": false,
     "mcp_enabled": false,
     "mcp_token": ""
@@ -42,6 +42,13 @@
       "version": "1.8.0",
       "description": "Stage image and video files in a built-in Gallery browser, preview AI-generated names, then safely apply or undo batch renames.",
       "repository": "https://github.com/LainStable/SDCodex-AiRenamer"
+    },
+    {
+      "id": "llamaccp",
+      "name": "Llamaccp",
+      "version": "1.0.0",
+      "description": "Index, browse, and download HuggingFace GGUF models with model cards, run llama.cpp (llama-server) with configurable options, chat in a themed llama.cpp UI, and expose an internal/external OpenAI-compatible API.",
+      "repository": "https://github.com/LainStable/SDCodex-Llamaccp"
     }
   ]
 }
